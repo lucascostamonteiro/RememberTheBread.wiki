@@ -2,8 +2,11 @@
  Remember the Bread it's for users to set reminders for future tasks
 
 1. Account creation and logins
- * Users can sign up, log in, and log out
- * Users can use a demo log in for trial
+ * users can sign up, log in, and log out
+ * users can use a demo log in for trial
+ * users can't use features without logging in
+ * logging users are redirected to profile page
+ * logged out users are redirected to home page
 
 2. Tasks and lists 
  * creation 
@@ -25,4 +28,3 @@
 6. BONUS
  * Autocomplete
  * Subtasks
- * 
