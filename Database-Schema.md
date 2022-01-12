@@ -1,7 +1,15 @@
 # Database Schema
 ## `users`
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-* 
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  |not null, primary key  |
+| firstName  | string  | not null |
+| lastName  | string  | not null |
+| email  | datetime | not null, unique |
+| password  | datetime  | not null |
+## `list`
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | integer  |not null, primary key  |
+| name  | string  | not null |
+| completed  | string  | not null |
