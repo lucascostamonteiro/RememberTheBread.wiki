@@ -8,12 +8,12 @@
  * logging users are redirected to profile page
  * logged out users are redirected to home page
 
-### 2. Tasks and lists 
+### 2. Tasks 
  * creation 
  * edit
  * delete
 
-### 3. List Summary
+### 3. List
  * date/time
  * completed
  * incomplete 
