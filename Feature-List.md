@@ -13,18 +13,19 @@
  * edit
  * delete
 
-### 3. List
+### 3. List Summary
+ 
+
+### 4. List
  * date/time
  * completed
  * incomplete 
 
-### 4. Search
+### 5. Search
  * sorting
  * lists
  * tasks 
 
-### 5. Hosting (Heroku)
+### 6. Hosting (Heroku)
 
-### 6. BONUS
- * Autocomplete
- * Subtasks
+
