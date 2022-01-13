@@ -29,8 +29,14 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 
 ## Lists
-CRUD
-As a logged in user, I want to be able to CRUD lists.
+Create lists
+As a logged in user, I want to be able to create lists on my main page.
+ * When I'm on the `/app` page:
+   * I can name a list to add my tasks.
+Update lists 
+As a logged in user, I want to be able to edit my lists on my main page.
+  * When I'm on the `/app/#${list}`:
+    
 
 ## Tasks
 CRUD
@@ -40,5 +46,5 @@ As a logged in user, I want to be able to CRUD tasks.
 As a logged in user, I want to be able to view my lists easily on my main page.
 
 ## Search and Sort
-As a logged in user, I want to be able to search for my lists and tasks. I also want to be able to sort them.
+As a logged in user, I want to be able to search for tasks. I also want to be able to sort them.
 
