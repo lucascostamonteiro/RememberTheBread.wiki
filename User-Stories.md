@@ -36,6 +36,9 @@ As a logged in user, I want to be able to CRUD lists.
 CRUD
 As a logged in user, I want to be able to CRUD tasks.
 
+## List summary
+As a logged in user, I want to be able to view my lists easily on my main page.
+
 ## Search and Sort
 As a logged in user, I want to be able to search for my lists and tasks. I also want to be able to sort them.
 
