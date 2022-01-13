@@ -5,7 +5,7 @@
 | id  | integer  |not null, primary key  |
 | firstName  | string  | not null |
 | lastName  | string  | not null |
-| email  | datetime | not null, unique |
+| email  | string | not null, unique |
 | password  | string  | not null |
 ## `list`
 | column name  | data type | details |
