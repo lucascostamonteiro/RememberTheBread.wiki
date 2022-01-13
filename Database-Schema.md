@@ -6,7 +6,7 @@
 | firstName  | string  | not null |
 | lastName  | string  | not null |
 | email  | datetime | not null, unique |
-| password  | datetime  | not null |
+| password  | string  | not null |
 ## `list`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
