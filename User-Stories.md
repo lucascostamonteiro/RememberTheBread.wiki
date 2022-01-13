@@ -36,3 +36,6 @@ As a logged in user, I want to be able to CRUD lists.
 CRUD
 As a logged in user, I want to be able to CRUD tasks.
 
+## Search and Sort
+As a logged in user, I want to be able to search for my lists and tasks. I also want to be able to sort them.
+
