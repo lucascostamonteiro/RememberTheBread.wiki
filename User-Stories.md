@@ -29,14 +29,25 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 
 ## Lists
+
 Create lists
 As a logged in user, I want to be able to create lists on my main page.
- * When I'm on the `/app` page:
+ * When I'm on the `/:userId` page:
    * I can name a list to add my tasks.
+
+Read Lists
+As a logged in user, I want to be able to see all my lists in the list summary on the left side of the main page.
+
+
 Update lists 
 As a logged in user, I want to be able to edit my lists on my main page.
-  * When I'm on the `/app/#${list}`:
-    
+  * When I'm on the `/:userId/:list`:
+    * I can rename the selected list by pressing a button next to the list.
+
+Delete lists
+As a logged in user, I want to be able to delete any of my lists.
+  * When I'm on the `/:userId` page:
+     * I can remove a list by pressing a button next to the selected list. It should ask me if I'm sure about deleting it then redirect to the main page `/:userId`.
 
 ## Tasks
 CRUD
