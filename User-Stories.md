@@ -19,8 +19,7 @@ As a registered and unauthorized user, I want to be able to log in to the websit
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
 ### Demo User
-As an unregistered and unauthorized user, I would like an easy to find and clear button for both the /signup and /login pages.
-
+On the log-in page, a demo user will be able to click a button to gain access to the site and access all of the features.
 
 ### Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
