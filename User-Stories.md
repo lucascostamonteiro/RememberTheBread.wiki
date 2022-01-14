@@ -46,7 +46,7 @@ As a logged in user, I want to be able to edit my lists on my main page.
 
 Delete lists
 As a logged in user, I want to be able to delete any of my lists.
-  * When I'm on the `/:userId` page:
+  * When I'm on the `/:userId/:list` page:
      * I can remove a list by pressing a button next to the selected list. It should ask me if I'm sure about deleting it then redirect to the main page `/:userId`.
 
 ## Tasks
