@@ -19,7 +19,7 @@ As a registered and unauthorized user, I want to be able to log in to the websit
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button for both the /signup and /login pages.
+As an unregistered and unauthorized user, I would like an easy to find and clear button for both the /signup and /login pages.
 
 
 ### Log Out
