@@ -24,3 +24,9 @@ List page
 This page would render the HTML associated with the list (displaying the tasks).
 
 
+`/task/add`
+### Add a Task 
+This button will allow you to add a task without being redirected, once the task is added the user will see the new task on the desired list.
+
+
+
