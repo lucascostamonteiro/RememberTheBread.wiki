@@ -17,13 +17,13 @@ This page displays a signup form.
 
 
 ### Log out page
-`/logout`
-This page would redirect to the log in page.
-* GET /login
+`/`
+This page would redirect to the welcome page.
+* GET /
 
 
 ### List page
-`/app`
+`/:userId`
 This page would render the HTML associated with the list (displaying the tasks).
 
 
