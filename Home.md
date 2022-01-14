@@ -1,3 +1,3 @@
 Welcome to the RememberTheBread wiki!
 
-## [Home](Home)
+## [Home](API Routes)
