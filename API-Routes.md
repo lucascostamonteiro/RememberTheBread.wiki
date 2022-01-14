@@ -10,7 +10,6 @@ A logged in user may delete one of my tasks, removing it from my `/app` page and
 
    `DELETE /:user/:taskId`
 
-## List
 A logged in user may edit one of my tasks, marking it as complete or renaming it, which appears both in the database and on the frontend.
 
    `PUT /:user/:taskId`
