@@ -53,17 +53,17 @@ As a logged in user, I want to be able to delete any of my lists.
 Create tasks
 As a logged in user, I want to be able to create new tasks and add them to any of my lists.
   * When I'm on the `/:userId` page:
-    * I can fill out a new task, add to any of my lists, and submit a new task to do.
+    * I can fill out a new task, add to any of my lists, and submit a new task to complete.
 
 Read tasks
-As a logged in user, I want to be able to see all my tasks displaying in the main page.
+As a logged in user, I want to be able to see all my tasks displayed on the main page.
   * When I'm on the `/:userId` page:
-    * I can see all my tasks listed in my home page.
+    * I can see all my tasks listed on my home page.
 
 Update tasks
 As a logged in user, I want to be able to edit.
   * When I'm on the `/:userId` page:
-    * I can select any task, rename, and expected completion.
+    * I can select any task to rename, or change expected completion date.
 
 Delete tasks
 As a logged in user, I want to be able to delete tasks.
@@ -73,7 +73,7 @@ As a logged in user, I want to be able to delete tasks.
 ## List summary
 As a logged in user, I want to be able to view my lists easily on my main page.
   * When I'm on the `/:userId` page:
-    * I can easily navigate between lists by viewing and selecting any of them in the left side of the screen.
+    * I can easily navigate between lists by viewing and selecting any of them on the left side of the screen.
 
 ## Search 
 As a logged in user, I want to be able to search for tasks.
