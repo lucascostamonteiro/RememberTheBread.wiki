@@ -13,7 +13,7 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the /login page:
    * I would like to be able to enter my email and password.
-   * I would like the website to log me in upon successful completion of the lob-up form.
+   * I would like the website to log me in upon successful completion of the log-in form.
 
 * When I enter invalid data on the log-up form:
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
