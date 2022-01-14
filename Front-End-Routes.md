@@ -26,7 +26,9 @@ This page would redirect to the log in page.
 `/app`
 This page would render the HTML associated with the list (displaying the tasks).
 
-
+### Task page
+`/app`
+This will render all of your tasks.
 
 
 
