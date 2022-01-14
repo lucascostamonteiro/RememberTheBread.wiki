@@ -23,4 +23,4 @@
 | task  | string  | not null |
 | completed  | boolean  | not null |
 | expected_completion  | timestamp | not null |
-| expected_completion  | timestamp |  |
+| actual_completion  | timestamp |  |
