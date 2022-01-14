@@ -5,7 +5,7 @@ A logged in user may create new lists.
 
    `POST/:userId/:listId`
 
-A logged in user may delete one of my lists, removing it from my list summary, from database, and redirecting to the default page `/:userId`.
+A logged in user may delete one of my lists, removing it from my list summary and from the database.
 
    `DELETE /:userId/:listId`
 
