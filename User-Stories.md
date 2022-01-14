@@ -35,7 +35,7 @@ As a logged in user, I want to be able to create lists on my main page.
  * When I'm on the `/:userId` page:
    * I can name a list to add my tasks.
 
-Read Lists
+Read lists
 As a logged in user, I want to be able to see all my lists in the list summary on the left side of the main page.
 
 
@@ -50,7 +50,19 @@ As a logged in user, I want to be able to delete any of my lists.
      * I can remove a list by pressing a button next to the selected list. It should ask me if I'm sure about deleting it then redirect to the main page `/:userId`.
 
 ## Tasks
-CRUD
+Create tasks
+As a logged in user, I want to be able to create new tasks and add them to any of my lists.
+  * When I'm on the `/:userId` page:
+    * I can fill out a new task, add to any of my lists, and submit a new task to do.
+
+Read tasks
+As a logged in user, I want to be able to see all my tasks displaying in the main page.
+  * When I'm on the `/:userId` page:
+    I can see all my tasks listed in my home page.
+
+Update tasks
+As a logged in user, I want to be able to edit 
+D
 As a logged in user, I want to be able to CRUD tasks.
 
 ## List summary
