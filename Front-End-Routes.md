@@ -22,7 +22,7 @@ This page would redirect to the log in page.
 * GET /login
 
 
-List page
+### List page
 `/app`
 This page would render the HTML associated with the list (displaying the tasks).
 
