@@ -74,6 +74,8 @@ As a logged in user, I want to be able to delete tasks.
 As a logged in user, I want to be able to view my lists easily on my main page.
   * When I'm on the `/:userId` page:
     * I can easily navigate between lists by viewing and selecting any of them on the left side of the screen.
+    * I am able to see the name of my list all my lists.
+
 
 ## Search 
 As a logged in user, I want to be able to search for tasks.
